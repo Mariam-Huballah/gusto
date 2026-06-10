@@ -4,7 +4,7 @@ const menuItems = [
     name: "Pasta Primavera",
     type: "Delicious Food",
     price: 15.0,
-    image: "public/images/Pasta-Primavera24-4.webp",
+    image: "build/images/Pasta-Primavera24-4.webp",
   },
   {
     id: 2,
