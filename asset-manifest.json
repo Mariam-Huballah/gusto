@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/gusto/static/css/main.8100bddd.css",
+    "main.js": "/gusto/static/js/main.0b85696d.js",
+    "index.html": "/gusto/index.html",
+    "main.8100bddd.css.map": "/gusto/static/css/main.8100bddd.css.map",
+    "main.0b85696d.js.map": "/gusto/static/js/main.0b85696d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8100bddd.css",
+    "static/js/main.0b85696d.js"
+  ]
+}
